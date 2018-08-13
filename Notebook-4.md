@@ -3,7 +3,6 @@
 ## Last week's critique
 
 Previously, as with the prototype for the Trigonometric Proofs Domain-Specific Language, a major struggle encountered during the implementation was the oversimplification of certain steps which resulted in the several steps of the proof simply being skipped. Basis the feedback received from Dr. Wiedermann during the final individual meeting – in an attempt to correct this – I spent a great deal of time over the past week studying and analysing the specific module used by this DSL to transform trigonometric functions in an attempt to be able to gain an understanding of the different layers of each of the transformation algorithms and to try to comprehend how to separate out and only utilise certain layers of the function. I am still working to try to correct this problem by employing the aforementioned method and hope to be able to correct it over the next few days.
-Description
 
 ## Description
 
