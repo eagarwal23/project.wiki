@@ -32,7 +32,7 @@ Step 2: sin(x)*tan(x) + sin(x)
 Step 3: sin(x)**2/cos(x) + sin(x)
 Step 4: (sin(x) + cos(x))*sin(x)/cos(x)
 Final: (sin(x) + cos(x))*tan(x) = RHS
-
+```
 ## Language implementation
 
 This DSL will be an internal DSL since there will be some degree of dependency on the syntax of the host-language. While the dependence exists, the implementation will attempt to eliminate as much of the host-flavour as is possible in order to make the language easy to learn and use for the users. This is why the syntax of the justifications is close to human language. 
